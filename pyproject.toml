@@ -3,6 +3,9 @@ name = "enzyme-classifier"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
+    "biopython>=1.88",
+    "jupyter>=1.1.1",
     "pandas>=3.1.2",
     "torch>=2.15.0",
+    "tqdm>=4.70.1",
 ]
