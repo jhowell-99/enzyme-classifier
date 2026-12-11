@@ -11,11 +11,18 @@ This project was submitted for the individual project assessment as part of the 
 
 ### Instructions
 ---
-1. Clone the notebook to your machine with ```git clone https://github.com/jhowell-99/enzyme-classifier```
-2. Create the python environment required ```uv sync```
-3. Change directory ```cd src```
-4. Make the data wrapper script exectuable ```chmod +x ./data_wrapper_script.sh```
-5. Run the data wrapper script ```./data_wrapper_script.sh```
+1. Clone the notebook to your machine with
+    ```git clone https://github.com/jhowell-99/enzyme-classifier```
+2. Enter the repo
+    ``` cd enzyme-classifier```
+3. Create the python environment required
+    ```uv sync```
+4. Change directory
+    ```cd src```
+5. Make the data wrapper script exectuable
+    ```chmod +x ./data_wrapper_script.sh```
+6. Run the data wrapper script
+    ```./data_wrapper_script.sh```
 
 This will download and process all the data required to run the two notebooks. You must select the enzyme-classifier environment as your jupyter kernel.
 
