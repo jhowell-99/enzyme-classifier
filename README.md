@@ -20,7 +20,7 @@ This project was submitted for the individual project assessment as part of the 
 4. Change directory<br>
     ```cd src```
 5. Make the data wrapper script exectuable<br>
-    ```chmod +x ./data_wrapper_script.sh```
+    ```chmod u+x data_wrapper_script.sh ``
 6. Run the data wrapper script<br>
     ```./data_wrapper_script.sh```
 
