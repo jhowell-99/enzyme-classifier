@@ -1,0 +1,83 @@
+{
+    "args": {
+        "categorical_features": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+        ],
+        "class_weight": "balanced",
+        "max_iter": 1000,
+        "random_state": 123,
+        "verbose": 1
+    },
+    "model": "HistGradientBoostingClassifier",
+    "report": {
+        "accuracy_score": 0.5822201017811705,
+        "classification_report": {
+            "accuracy": 0.5822201017811705,
+            "hydrolases": {
+                "f1-score": 0.66675,
+                "precision": 0.7219815917704385,
+                "recall": 0.619368323269856,
+                "support": 4306.0
+            },
+            "isomerases": {
+                "f1-score": 0.40217391304347827,
+                "precision": 0.355281207133059,
+                "recall": 0.46332737030411447,
+                "support": 559.0
+            },
+            "ligases": {
+                "f1-score": 0.3110367892976589,
+                "precision": 0.21160409556313994,
+                "recall": 0.5867507886435331,
+                "support": 317.0
+            },
+            "lyases": {
+                "f1-score": 0.4819639278557114,
+                "precision": 0.40318524727577537,
+                "recall": 0.5990037359900373,
+                "support": 803.0
+            },
+            "macro avg": {
+                "f1-score": 0.5312773265314191,
+                "precision": 0.506537875125782,
+                "recall": 0.5942203465211968,
+                "support": 12576.0
+            },
+            "oxidoreductases": {
+                "f1-score": 0.5508874410244888,
+                "precision": 0.5106205747605165,
+                "recall": 0.5980487804878049,
+                "support": 2050.0
+            },
+            "transferases": {
+                "f1-score": 0.6006077421059585,
+                "precision": 0.6821728691476591,
+                "recall": 0.5364644795846117,
+                "support": 4237.0
+            },
+            "translocases": {
+                "f1-score": 0.7055214723926381,
+                "precision": 0.6609195402298851,
+                "recall": 0.756578947368421,
+                "support": 304.0
+            },
+            "weighted avg": {
+                "f1-score": 0.5939908713960964,
+                "precision": 0.6231193818284372,
+                "recall": 0.5822201017811705,
+                "support": 12576.0
+            }
+        }
+    }
+}
