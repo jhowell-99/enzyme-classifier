@@ -3,32 +3,36 @@
 This project was submitted for the individual project assessment as part of the Data Science and Machine Learning module on the first year of the SWBio DTP.
 
 ### Requirements
+---
 1. uv
     - A package manager available [here](https://docs.astral.sh/uv/)
 2. python
     - This has been written and tested using python 3.14.10
 
 ### Instructions
-1. ```git clone https://github.com/jhowell-99/enzyme-classifier```
-2. ```uv sync```
-3. ```cd src```
-4. ```chmod +x ./data_wrapper_script.sh```
-5. ```./data_wrapper_script.sh```
+---
+1. Clone the notebook to your machine with ```git clone https://github.com/jhowell-99/enzyme-classifier```
+2. Create the python environment required```uv sync```
+3. Change directory ```cd src```
+4. Make the data wrapper script exectuable ```chmod +x ./data_wrapper_script.sh```
+5. Run the data wrapper script```./data_wrapper_script.sh```
 
-This will download and process all the data required to run the two notebooks.
+This will download and process all the data required to run the two notebooks. You must select the enzyme-classifier environment as your jupyter kernel.
 
-```eda.ipynb```
+```/src/eda.ipynb```
 - This contains the exploratory data analysis completed before model creation.
 - This can be run top to bottom with commentary alongside the various plots.
 
-```building_models.ipynb```
+```/src/building_models.ipynb```
 - 3 different ML models were built to try and address the enzyme classification challenge.
 - The notebook takes around 2 minutes to run start to finish on an M5 macbook with 16 cores.
 
 ### Datasets
+---
 1. All sequences in the [PDB](https://www.rcsb.org/downloads/fasta?)
 2. EC classified enzymes from [SIFTS](https://www.ebi.ac.uk/pdbe/docs/sifts/quick.html)
 
-### Issues
+### Potential Issues
+---
 - The initial data download from the rcsb can occasionally fail, returning a ```ConnectionRefusedError```.
 - This hasn't occurred particularly often during testing and will succeed when you run the script a second time.
