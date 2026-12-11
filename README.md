@@ -15,6 +15,10 @@ This project was submitted for the individual project assessment as part of the 
     ```git clone https://github.com/jhowell-99/enzyme-classifier```
 2. Enter the repo<br>
     ```cd enzyme-classifier```
+3. If on Mac:<br>
+    ```source .venv/bin/activate```
+    If on Windows (powershell)<br>
+    ```..venv\Scripts\Activate.ps1```
 3. Create the python environment required<br>
     ```uv sync```
 4. Change directory<br>
