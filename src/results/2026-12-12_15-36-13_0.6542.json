@@ -1,0 +1,84 @@
+{
+    "args": {
+        "categorical_features": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+        ],
+        "class_weight": "balanced",
+        "max_iter": 10000,
+        "random_state": 123,
+        "verbose": 1
+    },
+    "model": "HistGradientBoostingClassifier",
+    "report": {
+        "accuracy_score": 0.6541825699745547,
+        "classification_report": {
+            "accuracy": 0.6541825699745547,
+            "hydrolases": {
+                "f1-score": 0.7156644394951744,
+                "precision": 0.7658898305084746,
+                "recall": 0.6716209939619137,
+                "support": 4306.0
+            },
+            "isomerases": {
+                "f1-score": 0.4921383647798742,
+                "precision": 0.43899018232819076,
+                "recall": 0.5599284436493739,
+                "support": 559.0
+            },
+            "ligases": {
+                "f1-score": 0.44368600682593856,
+                "precision": 0.3469750889679715,
+                "recall": 0.6151419558359621,
+                "support": 317.0
+            },
+            "lyases": {
+                "f1-score": 0.5312993161493951,
+                "precision": 0.4599271402550091,
+                "recall": 0.6288916562889165,
+                "support": 803.0
+            },
+            "macro avg": {
+                "f1-score": 0.6092248008588751,
+                "precision": 0.582489523340653,
+                "recall": 0.6548708639840476,
+                "support": 12576.0
+            },
+            "oxidoreductases": {
+                "f1-score": 0.6284539849280658,
+                "precision": 0.5908115070845856,
+                "recall": 0.671219512195122,
+                "support": 2050.0
+            },
+            "transferases": {
+                "f1-score": 0.6744853399875234,
+                "precision": 0.7154579142403388,
+                "recall": 0.6379513806938872,
+                "support": 4237.0
+            },
+            "translocases": {
+                "f1-score": 0.7788461538461539,
+                "precision": 0.759375,
+                "recall": 0.7993421052631579,
+                "support": 304.0
+            },
+            "weighted avg": {
+                "f1-score": 0.6605385275770403,
+                "precision": 0.6755755797613141,
+                "recall": 0.6541825699745547,
+                "support": 12576.0
+            }
+        }
+    }
+}

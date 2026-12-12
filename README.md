@@ -5,7 +5,7 @@ This project was submitted for the individual project assessment as part of the 
 ### Requirements
 ---
 1. uv
-    - A package manager available [here](https://docs.astral.sh/uv/)
+    - A package manager, available [here](https://docs.astral.sh/uv/)
 2. python
     - This has been written and tested using python 3.14.10
 

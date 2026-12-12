@@ -12,7 +12,7 @@ enzymes = enzymes[enzymes['seq_length'] > 50]
 # Remove duplicate sequences
 enzymes = enzymes.drop_duplicates(subset='sequence', keep='first')
 # Remove non-canonical amino acids from sequences
-enzymes = enzymes[~enzymes['sequence'].str.contains('[BOUXZ]', na=False)]
+enzymes = enzymes[~enzymes['sequence'].str.contains('[BOUXZJ]', na=False)]
 print(f"Number of enzymes after filtering: {len(enzymes)}")
 
 enzymes.to_csv('../data/enzymes_filtered.csv', index=False)
