@@ -1,5 +1,6 @@
 .DS_Store
 /data/*
+/src/models/*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
